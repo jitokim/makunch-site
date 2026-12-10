@@ -14,6 +14,8 @@ internal notes live in a separate, private repository.
 | `/<app>/privacy/` | Privacy Policy URL | **yes, for every app** |
 | `/<app>/support/` | Support URL | **yes, for every app** |
 | `/` | Marketing URL | optional |
+| `/<app>/`, `/<app>/ja/`, `/<app>/en/` | app intro pages for search (text = the live App Store description of that language) | no |
+| `/sitemap.xml` | list of the intro pages, for Google Search Console | no |
 
 A custom EULA is *not* required: Apple applies its standard licence agreement
 unless you supply your own, and these apps have no subscriptions, which is the
